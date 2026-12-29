@@ -36,7 +36,9 @@ jobs:
 
       - name: Setup Android
         uses: android-actions/setup-android@v4
-      - name: Install and build
+        with:
+          packages: 'platform-tools'
+          name:Install and bulid
         working-directory: app-src
         run: |
           npm install
