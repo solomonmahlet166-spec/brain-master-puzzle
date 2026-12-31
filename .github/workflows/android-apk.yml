@@ -41,7 +41,7 @@ jobs:
       - name: Install and bulid
         working-directory: app-src
         run: |
-          npm install
+         npm install --legacy-peer-deps
           npm run build
           npx cap add android
           npx cap sync android
