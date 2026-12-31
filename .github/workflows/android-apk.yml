@@ -1,7 +1,7 @@
 
 name: Build BRAIN MASTER APK
 
-on:
+on: 
   workflow_dispatch:
   push:
     branches: [main]
